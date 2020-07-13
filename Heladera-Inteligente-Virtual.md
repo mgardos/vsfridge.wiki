@@ -1,0 +1,16 @@
+# Heladera Inteligente Virtual 
+
+1. [Diseño detallado](vsfridge-detailed-design)
+   1. [Arquitectura](vsfridge-detailed-design-architecture)
+      1. Etiquetador de alimentos
+      2. Inspector de alimentos
+   2. [Modelo de implementacion](vsfridge-implementation-model)
+      1. Entrenamiento y validacion del modelo de identificacion de alimentos 
+2. [Prototipado](vsfridge-prototyping)
+   1. Simulador de heladera inteligente
+   2. Simulador de interaccion de usuario
+   3. Prototipo de acceso de a distancia
+3. [Casos de prueba](vsfridge-test-cases)
+   1. Conjunto de datos de alimentos
+   2. Definicion de casos
+   3. Ejecucion de casos
