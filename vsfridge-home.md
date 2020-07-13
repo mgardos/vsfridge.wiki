@@ -1,4 +1,4 @@
-# Contenidos
+# Heladera Inteligente Virtual
 
 1. [Diseño detallado](vsfridge-detailed-design)
    1. [Arquitectura](vsfridge-detailed-design-architecture)
