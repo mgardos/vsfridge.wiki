@@ -2,8 +2,11 @@
 
 1. [Diseño detallado](vsfridge-detailed-design)
    1. [Arquitectura](vsfridge-detailed-design-architecture)
-      1. Etiquetador de alimentos
-      2. Inspector de alimentos
+      1. [Modulo Core](vsfridge-detailed-design-architecture-core)
+      2. [Modulo Ai](vsfridge-detailed-design-architecture-ai)
+      3. [Modulo Emu](vsfridge-detailed-design-architecture-emu)
+      4. [Modulo Assembly](vsfridge-detailed-design-architecture-assembly)
+      5. [Modulo Graphics](vsfridge-detailed-design-architecture-graphics)
    2. [Modelo de implementacion](vsfridge-implementation-model)
       1. Entrenamiento y validacion del modelo de identificacion de alimentos 
 2. [Prototipado](vsfridge-prototyping)
