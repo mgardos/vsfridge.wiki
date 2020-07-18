@@ -12,8 +12,40 @@ El siguiente diagrama presenta las clases y sus relaciones correspondientes al m
 
 A continuación se describe cada una de las interfaces y clases del diagrama:
 
-# Interfaz SmartFridge
+__Interfaz SmartFridge__
+
+Define el comportamiento de la heladera inteligente virtual.
+
+| Nombre del método | Propósito                                                              |
+|-------------------|------------------------------------------------------------------------|
+| turnOn            | Enciende la heladera                                                   |
+| open(id)          | Abre la puerta de la heladera identificada por _id_                    |
+| put(product)      | Permite introducir el alimento _product_ en el interior de la heladera |
+| take(product)     | Permite tomar el alimento _product_ del interior de la heladera        |
+| close(id)         | Cierra la puerta de la heladera identificada por _id_                  |
+| turnOff           | Apaga la heladera                                                      |
+
+__Interfaz FridgeDoor__
 
 ...
 
-# 
+__Interfaz FridgeDoors__
+
+...
+
+__Interfaz FridgeShelf__
+
+...
+
+__Interfaz FridgeShelves__
+
+...
+
+__Interfaz Sensor__
+
+...
+
+__Interfaz Sensors__
+
+...
+
