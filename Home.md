@@ -14,6 +14,6 @@
    2. Simulador de interaccion de usuario
    3. Prototipo de acceso de a distancia
 3. [Casos de prueba](vsfridge-test-cases)
-   1. Conjunto de datos de alimentos
-   2. Definicion de casos
+   1. [Conjunto de datos de alimentos](vsfridge-test-cases-data)
+   2. [Definicion de casos](vsfridge-test-cases-definition)
    3. Ejecucion de casos
