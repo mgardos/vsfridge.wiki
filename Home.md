@@ -8,7 +8,7 @@
       4. [Modulo Assembly](vsfridge-detailed-design-architecture-assembly)
       5. [Modulo Graphics](vsfridge-detailed-design-architecture-graphics)
    2. [Modelo de implementacion](vsfridge-implementation-model)
-      1. Entrenamiento y validacion del modelo de identificacion de alimentos 
+      1. [Entrenamiento y validacion del modelo de identificacion de alimentos](vsfridge-implementation-model-food-identification)
 2. [Prototipado](vsfridge-prototyping)
    1. Simulador de heladera inteligente
    2. Simulador de interaccion de usuario
