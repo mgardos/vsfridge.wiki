@@ -18,8 +18,7 @@ Define el comportamiento de la heladera inteligente virtual. A continuación se 
 | take(product)     | Permite tomar el alimento _product_ del interior de la heladera        |
 | close(id)         | Cierra la puerta de la heladera identificada por _id_                  |
 | turnOff           | Apaga la heladera                                                      |
-
-
+<br/><br/>
 __Interfaz FridgeDoor__
 
 Define el comportamiento de una puerta de heladera inteligente virtual. A continuación se describen los metodos de la interfaz:
@@ -31,8 +30,7 @@ Define el comportamiento de una puerta de heladera inteligente virtual. A contin
 | close()           | Cierra la puerta                                                         |
 | timeElapsed()     | Permite consultar el tiempo transcurrido desde que la puerta fue abierta |
 | timesOpened()     | Permite consultar el número de veces que la puerta fue abierta           |
-
-
+<br/><br/>
 __Interfaz FridgeDoors__
 
 Define el comportamiento de un contenedor de puertas. Dado que una heladera suele disponer de más de una puerta, un contenedor de puertas facilita el acceso a las mismas. A continuación se describen los metodos de la interfaz:
@@ -44,8 +42,7 @@ Define el comportamiento de un contenedor de puertas. Dado que una heladera suel
 | size()            | Permite consultar la cantidad de puertas que aloja el contenedor            |
 | capacity()        | Permite consultar la cantidad de puertas que el contenedor puede alojar     |
 | hasCapacity()     | Permite consultar si el contenedor dispone de capacidad para alojar puertas |
-
-
+<br/><br/>
 __Interfaz FridgeShelf__
 
 Define el comportamiento del estante de la heladera inteligente virtual. A continuación se describen los metodos de la interfaz:
@@ -55,8 +52,7 @@ Define el comportamiento del estante de la heladera inteligente virtual. A conti
 | hasCapacityForSensors() | Permite consultar la capacidad del estante para atachar sensores |
 | hasSensors()            | Permite consultar si el estante dispone de sensores atachados    |
 | addSensor(sensor)       | Agregar el sensor _sensor_ al estante                            |
-
-
+<br/><br/>
 __Interfaz FridgeShelves__
 
 Define el comportamiento de un contenedor de estantes. Dado que una heladera suele disponer de más de un estante, un contenedor de estantes facilita el acceso a los mismos. A continuación se describen los metodos de la interfaz:
@@ -68,8 +64,7 @@ Define el comportamiento de un contenedor de estantes. Dado que una heladera sue
 | size()            | Permite consultar la cantidad de estantes que aloja el contenedor            |
 | capacity()        | Permite consultar la cantidad de estantes que el contenedor puede alojar     |
 | hasCapacity()     | Permite consultar si el contenedor dispone de capacidad para alojar estantes |
-
-
+<br/><br/>
 __Interfaz Sensor__
 
 Define el comportamiento de los sensores utilizados por la heladera inteligente virtual para detectar cambios. A continuación se describen los metodos de la interfaz:
@@ -80,8 +75,7 @@ Define el comportamiento de los sensores utilizados por la heladera inteligente 
 | sensedValuesIterator() | Genera un iterador para acceder a los valores sensados por el sensor                   |
 | enable()               | Habilita el sensor a sensar                                                            |
 | disable()              | Dishabilita el sensor para que deje de sensar                                          |
-
-
+<br/><br/>
 __Interfaz Sensors__
 
 Define el comportamiento de un contenedor de sensores. Dado que una heladera podría disponer de uno o más sensores, un contenedor de sensores facilita el acceso a los mismos. A continuación se describen los metodos de la interfaz:
