@@ -1,7 +1,3 @@
-# Heladera inteligente virtual
-
-## Diseño detallado
-
 ### Arquitectura
 
 El siguiente diagrama de componentes presenta las unidades de software que conforman la heladera inteligente virtual:
