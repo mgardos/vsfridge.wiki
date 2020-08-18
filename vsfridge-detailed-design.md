@@ -1,5 +1,3 @@
-# Heladera Inteligente Virtual
-
 ## Diseño detallado
 
 El diseño de la heladera inteligente virtual es detallado mediante:
