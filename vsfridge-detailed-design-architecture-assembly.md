@@ -17,6 +17,7 @@ Define el comportamiento que permite desacoplar los componentes que facilitan el
 | useFridge(fridgeId, usage)         | Use the fridge identified by _id_, as it is defined by the provided instance of usage        |
 | makeFridge(model)                  | Creates a fridge as it is defined by the provided instance of model                          |
 | discardFridge(fridgeId)            | Dismiss the fridge identified by _id_ so it is not longer available                          |
+
 <br/>
 <br/>
 __Interfaz FridgeStore__
