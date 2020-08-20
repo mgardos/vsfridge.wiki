@@ -12,6 +12,7 @@ Define el comportamiento del controlador que recibe y procesa los pedidos a hela
 
 | Nombre del método | Propósito                                                              |
 |-------------------|------------------------------------------------------------------------|
+|                   |                                                                        |
 
 __Interfaz FridgeDoorController__
 
@@ -19,6 +20,7 @@ Define el comportamiento del controlador que recibe y procesa los pedidos a cual
 
 | Nombre del método | Propósito                                                              |
 |-------------------|------------------------------------------------------------------------|
+|                   |                                                                        |
 
 __Interfaz TouchPanelController__
 
@@ -26,3 +28,4 @@ Define el comportamiento del controlador que recibe y procesa los pedidos al pan
 
 | Nombre del método | Propósito                                                              |
 |-------------------|------------------------------------------------------------------------|
+|                   |                                                                        |
